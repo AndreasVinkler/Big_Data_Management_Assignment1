@@ -1,3 +1,4 @@
-# bdm-a1-template
+# Assignment 1 Big Data Management
 
-This template will help you connect to a Spark Cluster App submitted on SDU UCloud and show you how to load in the data.
+This project answers assignment 1 for Big Data Management
+
